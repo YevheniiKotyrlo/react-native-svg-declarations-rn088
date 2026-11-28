@@ -1,0 +1,15 @@
+{
+  "name": "react-native-svg-declarations-rn088",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Type-checks an app that imports react-native-svg, built from its default branch, against React Native 0.88 with skipLibCheck off",
+  "dependencies": {
+    "react": "19.3.1",
+    "react-native": "0.88.1",
+    "react-native-svg": "file:.work/react-native-svg.tgz"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "7.0.2"
+  }
+}
